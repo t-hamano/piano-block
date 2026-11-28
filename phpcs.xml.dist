@@ -2,9 +2,26 @@
 <ruleset name="Piano Block Coding Standards">
 	<description>A custom set of coding standard rules for the Piano Block plugin.</description>
 	<file>.</file>
-	<rule ref="WordPress-Core" />
+	<rule ref="WordPress">
+		<exclude name="WordPress-Docs" />
+	</rule>
 	<rule ref="PHPCompatibilityWP" />
 	<config name="testVersion" value="8.2-" />
+	<config name="minimum_wp_version" value="7.1" />
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="piano-block" />
+			</property>
+		</properties>
+	</rule>
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="piano_block" />
+			</property>
+		</properties>
+	</rule>
 	<exclude-pattern>*/node_modules/*</exclude-pattern>
 	<exclude-pattern>*/vendor/*</exclude-pattern>
 	<exclude-pattern>*/build/*</exclude-pattern>
