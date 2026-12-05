@@ -45,7 +45,7 @@
 		"@wordpress/i18n": "7.1.0",
 		"@wordpress/icons": "^20.0.0",
 		"@wordpress/primitives": "5.1.0",
-		"@wordpress/scripts": "^37.1.0",
+		"@wordpress/scripts": "^37.3.0",
 		"clsx": "2.1.1",
 		"eslint-import-resolver-typescript": "^4.4.5",
 		"husky": "^9.1.7",
